@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloom & Co.</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>🌸 Bloom & Co.</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Fresh Flowers Delivered With Love</h2>
+    <p>Elegant bouquets for every occasion.</p>
+    <button onclick="scrollToBouquets()">Shop Now</button>
+</section>
+
+<section id="bouquets">
+    <h2>Featured Bouquets</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526045478516-99145907023c?w=500" alt="">
+            <h3>Rose Delight</h3>
+            <p>$35</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500" alt="">
+            <h3>Spring Garden</h3>
+            <p>$45</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=500" alt="">
+            <h3>Tulip Dream</h3>
+            <p>$40</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="builder">
+    <h2>Build Your Own Bouquet</h2>
+
+    <select id="flowers">
+        <option value="20">Tulips ($20)</option>
+        <option value="25">Roses ($25)</option>
+        <option value="30">Peonies ($30)</option>
+    </select>
+
+    <select id="wrap">
+        <option value="5">Basic Wrap ($5)</option>
+        <option value="10">Luxury Wrap ($10)</option>
+    </select>
+
+    <button onclick="calculatePrice()">Calculate</button>
+
+    <h3 id="price">Total: $25</h3>
+</section>
+
+<footer>
+    <p>© 2026 Bloom & Co.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
